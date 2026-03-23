@@ -1,0 +1,244 @@
+/* --- Global Styles & Variables --- */
+:root {
+    --primary-color: #4A90E2;
+    --background-color: #d1e5f6;
+    --sidebar-bg: #b6f3e2;
+    --card-bg: #eaeaeade;
+    --text-primary: #000000;
+    --text-secondary: #515151;
+    --border-color: #EAEBF0;
+    --shadow-color: rgba(0, 0, 0, 0.05);
+    --font-family: 'Inter', sans-serif;
+    --user-message-bg: #dcf8c6;
+    --bot-message-bg: #ffffff;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--font-family); background-color: var(--background-color); color: var(--text-primary); }
+a { text-decoration: none; color: inherit; }
+ul { list-style-type: none; }
+
+/* --- NEW MODERN LOGIN PAGE STYLES --- */
+.login-page-container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.login-welcome-section {
+    flex-basis: 50%;
+    background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.login-welcome-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3); /* Dark overlay */
+}
+.welcome-text-container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.welcome-text-container h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.welcome-text-container p {
+    font-size: 20px;
+}
+
+.login-form-section {
+    flex-basis: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    background-color: #f4f7fc;
+}
+
+.login-container.modern {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px var(--shadow-color);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.logo-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+.logo-header .logo-icon {
+    font-size: 32px;
+    color: var(--primary-color);
+}
+.logo-header h2 {
+    font-size: 28px;
+    color: var(--text-primary);
+}
+.login-header h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+.login-header p {
+    color: var(--text-secondary);
+    margin-bottom: 30px;
+}
+.login-form .input-group { margin-bottom: 20px; text-align: left; }
+.login-form label { display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px; }
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #fff;
+}
+.login-button { width: 100%; padding: 14px; background-color: var(--primary-color); color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: 600; cursor: pointer; transition: background-color 0.3s; }
+.login-options { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: 14px; }
+.remember-me { display: flex; align-items: center; gap: 6px; }
+.forgot-password { color: var(--primary-color); }
+
+
+/* --- DASHBOARD & OTHER PAGES --- */
+.dashboard-container { display: flex; min-height: 100vh; }
+.sidebar { width: 260px; background-color: var(--sidebar-bg); border-right: 1px solid var(--border-color); display: flex; flex-direction: column; padding: 20px; }
+.main-content { flex: 1; padding: 24px 32px; display: flex; flex-direction: column; max-height: 100vh; }
+
+/* --- Sidebar --- */
+.sidebar-header { display: flex; align-items: center; gap: 12px; padding: 10px 0 30px 10px; }
+/* Duplicated logo-icon style for sidebar */
+.sidebar-header .logo-icon { font-size: 32px; color: var(--primary-color); }
+.logo-text { font-size: 22px; font-weight: 700; }
+.sidebar-nav ul li { margin-bottom: 8px; }
+.sidebar-nav ul li a { display: flex; align-items: center; padding: 12px 16px; border-radius: 8px; font-weight: 500; transition: background-color 0.2s, color 0.2s; }
+.sidebar-nav ul li a:hover { background-color: #F0F5FD; color: var(--primary-color); }
+.sidebar-nav ul li.active a { background-color: var(--primary-color); color: white; }
+.sidebar-nav i { font-size: 22px; margin-right: 16px; }
+.sidebar-footer { margin-top: auto; }
+.user-profile { display: flex; align-items: center; gap: 12px; padding-top: 15px; border-top: 1px solid var(--border-color); }
+.user-profile img { width: 40px; height: 40px; border-radius: 50%; }
+.user-name { font-weight: 600; }
+.user-email { font-size: 12px; color: var(--text-secondary); }
+         
+.main-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-shrink: 0; }
+.breadcrumbs { color: var(--text-secondary); }
+.breadcrumbs .current { color: var(--text-primary); font-weight: 500; }
+.icon-button { background: none; border: none; font-size: 24px; color: var(--text-secondary); cursor: pointer; }
+.patient-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.patient-info { display: flex; align-items: center; gap: 20px; }
+.patient-info img { width: 60px; height: 60px; border-radius: 50%; }
+.patient-details h1 { font-size: 28px; font-weight: 600; }
+.patient-details p { color: var(--text-secondary); }
+
+/* --- Section Navigation Bar --- */
+.section-nav { margin-bottom: 24px; border-bottom: 1px solid var(--border-color); }
+.section-nav ul { display: flex; gap: 24px; }
+.section-nav ul li a { display: block; padding: 16px 4px; font-weight: 500; color: var(--text-secondary); border-bottom: 2px solid transparent; }
+.section-nav ul li.active-section a { color: var(--primary-color); border-bottom-color: var(--primary-color); }
+
+/* --- Content Area & Cards --- */
+.content-area { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; margin-bottom: 24px; }
+.content-column .card:last-child { margin-bottom: 0; }
+.card-header { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 1px solid var(--border-color); }
+.card-header h2 { font-size: 18px; font-weight: 600; }
+.card-body { padding: 20px; }
+
+/* --- Specific Card Body Styles --- */
+.card-body h3 { font-size: 16px; margin-bottom: 8px; }
+.card-body .meta-info { font-size: 12px; color: var(--text-secondary); }
+.card-body .main-info { font-size: 14px; font-weight: 500; margin-top: 4px; }
+.allergy-item { display: flex; justify-content: space-between; align-items: center; }
+.severity-badge { background-color: #FBECEB; color: #e74c3c; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600; }
+.vitals-list { display: flex; flex-direction: column; }
+.vital-item { display: grid; grid-template-columns: auto 1fr; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border-color);}
+.vital-item:last-child { border-bottom: none; }
+.vital-info { display: flex; align-items: center; gap: 16px; font-weight: 500; }
+.vital-icon { font-size: 24px; width: 24px; text-align: center; color: var(--text-secondary); }
+.vital-reading { font-weight: 500; text-align: right; }
+.detail-item { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border-color); font-size: 14px; }
+.detail-item:last-child { border-bottom: none; }
+.detail-label { color: var(--text-secondary); }
+.detail-value { font-weight: 500; }
+
+/* --- Dashboard KPI Grid --- */
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-bottom: 24px; }
+.kpi-card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 20px; display: flex; align-items: center; gap: 16px; }
+.kpi-icon { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; color: var(--text-primary); }
+.kpi-info .kpi-value { font-size: 24px; font-weight: 700; display: block; }
+.kpi-info .kpi-label { font-size: 14px; color: var(--text-secondary); }
+
+/* --- Dashboard Patient & Appointment Lists --- */
+.patient-list, .appointment-list { list-style: none; }
+.patient-list-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border-color); }
+.patient-list-item:last-child { border-bottom: none; }
+.view-button { background-color: var(--primary-color); color: white; padding: 8px 16px; border-radius: 6px; font-weight: 500; font-size: 14px; transition: background-color 0.2s; }
+.view-button:hover { background-color: #357ABD; }
+.appointment-item { display: flex; align-items: center; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--border-color); }
+.appointment-item:last-child { border-bottom: none; }
+.appointment-date { background: #F0F5FD; color: var(--primary-color); border-radius: 8px; padding: 8px; font-weight: 600; text-align: center; font-size: 14px; min-width: 50px; }
+.appointment-details span { display: block; }
+.appointment-name { font-weight: 500; }
+.appointment-time { font-size: 12px; color: var(--text-secondary); }
+
+/* --- Care Plan Table & Form --- */
+.care-plan-table { width: 100%; border-collapse: collapse; }
+.care-plan-table th, .care-plan-table td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--border-color); }
+.care-plan-table th { font-weight: 600; font-size: 14px; color: var(--text-secondary); }
+.status-badge { padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.status-badge.active { background-color: #D1F2EB; color: #148F77; }
+.status-badge.completed { background-color: #EAECEE; color: #566573; }
+.care-plan-form .input-group { margin-bottom: 16px; }
+.care-plan-form label { font-weight: 500; margin-bottom: 6px; display: block; font-size: 14px; }
+.care-plan-form input, .care-plan-form select, .care-plan-form textarea { width: 100%; padding: 10px; border: 1px solid var(--border-color); border-radius: 8px; font-size: 14px; font-family: var(--font-family); }
+.care-plan-form textarea { resize: vertical; }
+.patient-name-select { appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e"); background-repeat: no-repeat; background-position: right 10px center; background-size: 1em; padding-right: 2.5em; }
+
+/* --- Full Page Chat Interface --- */
+.chat-page-container { flex-grow: 1; display: flex; flex-direction: column; background: var(--card-bg); border-radius: 12px; overflow: hidden; }
+.chat-box-fullpage { flex-grow: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; }
+.message { display: flex; align-items: flex-start; gap: 10px; max-width: 75%; }
+.message-avatar { font-size: 28px; color: var(--primary-color); }
+.message-content { padding: 10px 15px; border-radius: 18px; line-height: 1.5; }
+.bot-message { align-self: flex-start; }
+.bot-message .message-content { background-color: var(--bot-message-bg); border-top-left-radius: 4px; }
+.user-message { align-self: flex-end; flex-direction: row-reverse; }
+.user-message .message-content { background-color: var(--user-message-bg); border-top-right-radius: 4px; }
+.user-message .message-avatar { color: var(--text-secondary); }
+.chat-input-container-fullpage { display: flex; padding: 10px; border-top: 1px solid var(--border-color); background: #fff; }
+.chat-input-container-fullpage input { flex-grow: 1; border: none; outline: none; padding: 10px; font-size: 16px; background: transparent; }
+.chat-input-container-fullpage button { background-color: var(--primary-color); color: white; border: none; border-radius: 50%; width: 44px; height: 44px; font-size: 22px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background-color 0.2s; }
+.chat-input-container-fullpage button:hover { background-color: #357ABD; }
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+    .sidebar { width: 70px; }
+    .sidebar span, .sidebar .user-info { display: none; }
+    .sidebar-header, .sidebar-nav ul li a, .sidebar-footer .user-profile { justify-content: center; }
+    .sidebar-nav i { margin-right: 0; }
+    .user-profile { border: none; }
+    
+    /* Responsive login page */
+    .login-page-container { flex-direction: column; }
+    .login-welcome-section { display: none; /* Hide image on smaller screens */ }
+    .login-form-section { flex-basis: 100%; }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCD Care - Chat with Expert</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header"><i class='bx bxs-heart-circle logo-icon'></i><span class="logo-text">NCD-Care</span></div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class='bx bxs-dashboard'></i><span>Dashboard</span></a></li>
+                    <li><a href="medical-summary.html"><i class='bx bxs-user-detail'></i><span>Patients</span></a></li>
+                    <li><a href="care-plans.html"><i class='bx bx-sitemap'></i><span>Care Plans</span></a></li>
+                    <li class="active"><a href="chatbot-page.html"><i class='bx bxs-conversation'></i><span>Chat Expert</span></a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile"><img src="https://i.pravatar.cc/40?u=courtney" alt="User Avatar"><div class="user-info"><span class="user-name">Dr. Tejas Agrawal</span><br><span class="user-email">tejasagrawal@mail.com</span></div></div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div class="breadcrumbs"><span>Chat</span> / <span class="current">Expert Assistant</span></div>
+                <div class="header-actions"><button class="icon-button"><i class='bx bxs-bell'></i></button></div>
+            </header>
+
+            <div class="chat-page-container">
+                <div id="chat-box" class="chat-box-fullpage">
+                    <div class="message bot-message">
+                        <i class='bx bxs-bot message-avatar'></i>
+                        <div class="message-content">Hello! I am your expert medical assistant. How can I help you today?</div>
+                    </div>
+                </div>
+                <div class="chat-input-container-fullpage">
+                    <input type="text" id="user-input" placeholder="Ask about symptoms, conditions, or care plans..." />
+                    <button id="send-button" onclick="sendMessage()"><i class='bx bxs-send'></i></button>
+                </div>
+            </div>
+
+        </main>
+    </div>
+    
+    <script src="chatbot.js"></script>
+</body>
+</html>

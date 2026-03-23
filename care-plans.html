@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCD Care - Care Plans</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header"><i class='bx bxs-heart-circle logo-icon'></i><span class="logo-text">NCD-Care</span></div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class='bx bxs-dashboard'></i><span>Dashboard</span></a></li>
+                    <li><a href="medical-summary.html"><i class='bx bxs-user-detail'></i><span>Patients</span></a></li>
+                    <li class="active"><a href="care-plans.html"><i class='bx bx-sitemap'></i><span>Care Plans</span></a></li>
+                    <li><a href="chatbot-page.html"><i class='bx bxs-conversation'></i><span>Chat Expert</span></a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile"><img src="https://i.pravatar.cc/40?u=courtney" alt="User Avatar"><div class="user-info"><span class="user-name">Dr. Tejas Agrawal</span><br><span class="user-email">tejasagrawal@mail.com</span></div></div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div class="breadcrumbs"><span>Care Plans</span> / <span class="current">Management</span></div>
+                <div class="header-actions"><button class="icon-button"><i class='bx bxs-bell'></i></button></div>
+            </header>
+
+            <div class="content-area" style="grid-template-columns: 2fr 1fr;">
+                <section class="content-column">
+                    <div class="card">
+                        <div class="card-header"><h2>Existing Care Plans</h2></div>
+                        <div class="card-body">
+                           <table class="care-plan-table">
+                               <thead>
+                                   <tr>
+                                       <th>Patient Name</th>
+                                       <th>Condition</th>
+                                       <th>Start Date</th>
+                                       <th>Status</th>
+                                   </tr>
+                               </thead>
+                               <tbody>
+                                   <tr>
+                                       <td class="patient-name">Patient Name</td>
+                                       <td>Diabetes Type II</td>
+                                       <td>01 Oct 2025</td>
+                                       <td><span class="status-badge active">Active</span></td>
+                                   </tr>
+                                    <tr>
+                                       <td class="patient-name">Patient Name</td>
+                                       <td>Hypertension</td>
+                                       <td>15 Sep 2025</td>
+                                       <td><span class="status-badge active">Active</span></td>
+                                   </tr>
+                                    <tr>
+                                       <td class="patient-name">Patient Name</td>
+                                       <td>General Wellness</td>
+                                       <td>20 Aug 2025</td>
+                                       <td><span class="status-badge completed">Completed</span></td>
+                                   </tr>
+                               </tbody>
+                           </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-column">
+                    <div class="card">
+                        <div class="card-header"><h2>Create New Plan</h2></div>
+                        <div class="card-body">
+                            <form class="care-plan-form">
+                                <div class="input-group">
+                                    <label for="patientName">Patient</label>
+                                    <select id="patientName" class="patient-name-select" required>
+                                        <option value="Patient Name">Patient Name</option>
+                                    </select>
+                                </div>
+                                <div class="input-group">
+                                    <label for="condition">Condition</label>
+                                    <input type="text" id="condition" placeholder="e.g., Post-operative care" required>
+                                </div>
+                                <div class="input-group">
+                                    <label for="startDate">Start Date</label>
+                                    <input type="date" id="startDate" required>
+                                </div>
+                                <div class="input-group">
+                                    <label for="goals">Goals</label>
+                                    <textarea id="goals" rows="3" placeholder="e.g., Lower A1c below 7%"></textarea>
+                                </div>
+                                <button type="submit" class="login-button">Create Plan</button>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+     <script src="patient-data.js"></script>
+</body>
+</html>

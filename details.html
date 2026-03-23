@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCD Care - Patient Details</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header"><i class='bx bxs-heart-circle logo-icon'></i><span class="logo-text">NCD-Care</span></div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class='bx bxs-dashboard'></i><span>Dashboard</span></a></li>
+                    <li class="active"><a href="medical-summary.html"><i class='bx bxs-user-detail'></i><span>Patients</span></a></li>
+                    <li><a href="care-plans.html"><i class='bx bx-sitemap'></i><span>Care Plans</span></a></li>
+                    <li><a href="chatbot-page.html"><i class='bx bxs-conversation'></i><span>Chat Expert</span></a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile"><img src="https://i.pravatar.cc/40?u=courtney" alt="User Avatar"><div class="user-info"><span class="user-name">Dr. Tejas Agrawal</span><br><span class="user-email">tejasagrawal@mail.com</span></div></div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div class="breadcrumbs"><span>Patient</span> / <span class="current patient-name">Patient Name</span></div>
+                <div class="header-actions"><button class="icon-button"><i class='bx bxs-bell'></i></button></div>
+            </header>
+
+            <section class="patient-header">
+                <div class="patient-info"><img src="https://i.pravatar.cc/60?u=jenny" alt="Patient Avatar"><div class="patient-details"><h1 class="patient-name">Patient Name</h1><p class="patient-meta">Gender - Age</p></div></div>
+            </section>
+            
+            <nav class="section-nav">
+                <ul>
+                    <li><a href="medical-summary.html">Medical Summary</a></li>
+                    <li class="active-section"><a href="details.html">Details</a></li>
+                </ul>
+            </nav>
+
+            <div class="content-area">
+                <section class="content-column">
+                    <div class="card"><div class="card-header"><h2>Personal Information</h2></div><div class="card-body"><div class="detail-item"><span class="detail-label">Full Name</span><span class="detail-value patient-name">Loading...</span></div><div class="detail-item"><span class="detail-label">Date of Birth</span><span id="detail-dob" class="detail-value">Loading...</span></div><div class="detail-item"><span class="detail-label">Gender</span><span id="detail-gender" class="detail-value">Loading...</span></div></div></div>
+                    <div class="card"><div class="card-header"><h2>Emergency Contact</h2></div><div class="card-body"><div class="detail-item"><span class="detail-label">Name</span><span id="detail-emergency-name" class="detail-value">Loading...</span></div><div class="detail-item"><span class="detail-label">Phone Number</span><span id="detail-emergency-phone" class="detail-value">Loading...</span></div></div></div>
+                </section>
+                <section class="content-column">
+                    <div class="card"><div class="card-header"><h2>Contact Information</h2></div><div class="card-body"><div class="detail-item"><span class="detail-label">Address</span><span id="detail-address" class="detail-value">Loading...</span></div><div class="detail-item"><span class="detail-label">Phone Number</span><span id="detail-phone" class="detail-value">Loading...</span></div></div></div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <div id="chat-widget">
+        <div id="chat-header">Chat with Expert</div>
+        <div id="chat-messages">
+            <div class="chat-message bot-message">Hello! How can I assist you today?</div>
+        <div id="chat-box"></div>
+        <div id="chat-input">
+            <input type="text" id="user-input" placeholder="Type a message..." />
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+    
+    <script src="patient-data.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCD Care - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header"><i class='bx bxs-heart-circle logo-icon'></i><span class="logo-text">NCD-Care</span></div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="dashboard.html"><i class='bx bxs-dashboard'></i><span>Dashboard</span></a></li>
+                    <li><a href="medical-summary.html"><i class='bx bxs-user-detail'></i><span>Patients</span></a></li>
+                    <li><a href="care-plans.html"><i class='bx bx-sitemap'></i><span>Care Plans</span></a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile"><img src="https://i.pravatar.cc/40?u=courtney" alt="User Avatar"><div class="user-info"><span class="user-name">Dr. Tejas Agrawal</span><br><span class="user-email">tejasagrawal@mail.com</span></div></div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div class="breadcrumbs"><span>Dashboard</span> / <span class="current">Overview</span></div>
+                <div class="header-actions"><button class="icon-button"><i class='bx bxs-bell'></i></button></div>
+            </header>
+
+            <section class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-icon" style="background-color: #D6EAF8;"><i class='bx bxs-user'></i></div>
+                    <div class="kpi-info">
+                        <span class="kpi-value">1</span>
+                        <span class="kpi-label">Active Patient</span>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon" style="background-color: #D1F2EB;"><i class='bx bx-clipboard'></i></div>
+                    <div class="kpi-info">
+                        <span class="kpi-value">3</span>
+                        <span class="kpi-label">Care Plans</span>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon" style="background-color: #FDEDEC;"><i class='bx bxs-calendar-check'></i></div>
+                    <div class="kpi-info">
+                        <span class="kpi-value">5</span>
+                        <span class="kpi-label">Upcoming Appointments</span>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon" style="background-color: #FEF9E7;"><i class='bx bxs-bell-ring'></i></div>
+                    <div class="kpi-info">
+                        <span class="kpi-value">2</span>
+                        <span class="kpi-label">Alerts</span>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="content-area" style="grid-template-columns: 2fr 1fr;">
+                <section class="content-column">
+                    <div class="card">
+                        <div class="card-header"><h2>Recent Patients</h2></div>
+                        <div class="card-body">
+                            <ul class="patient-list">
+                                <li class="patient-list-item">
+                                    <div class="patient-info"><img src="https://i.pravatar.cc/60?u=jenny" alt="Patient Avatar"><div class="patient-details"><h3>Patient Name</h3><p class="patient-meta">Gender - Age</p></div></div>
+                                    <a href="medical-summary.html" class="view-button">View</a>
+                                </li>
+                                </ul>
+                        </div>
+                    </div>
+                </section>
+                <section class="content-column">
+                     <div class="card">
+                        <div class="card-header"><h2>Upcoming Appointments</h2></div>
+                        <div class="card-body">
+                           <ul class="appointment-list">
+                                <li class="appointment-item">
+                                    <span class="appointment-date">Oct 28</span>
+                                    <div class="appointment-details">
+                                        <span class="appointment-name patient-name">Patient Name</span>
+                                        <span class="appointment-time">10:00 AM - Video Call</span>
+                                    </div>
+                                </li>
+                                <li class="appointment-item">
+                                    <span class="appointment-date">Nov 02</span>
+                                    <div class="appointment-details">
+                                        <span class="appointment-name patient-name">Patient Name</span>
+                                        <span class="appointment-time">2:30 PM - In-person</span>
+                                    </div>
+                                </li>
+                           </ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="patient-data.js"></script>
+</body>
+</html>
