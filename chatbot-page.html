@@ -32,6 +32,11 @@
             </header>
 
             <div class="chat-page-container">
+                <div class="chat-header-banner" style="text-align: center; padding: 20px; color: #333; border-bottom: 1px solid rgba(0,0,0,0.05);">
+                    <img src="https://cdn-icons-png.flaticon.com/512/387/387561.png" style="width: 60px; margin-bottom: 10px;">
+                    <h2 style="font-size: 24px;">🩺 Lucknow AI Medical Assistant</h2>
+                    <p style="font-size: 14px; opacity: 0.8;">Specialized Suggestions for Lucknow Doctors & Hospitals</p>
+                </div>
                 <div id="chat-box" class="chat-box-fullpage">
                     <div class="message bot-message">
                         <i class='bx bxs-bot message-avatar'></i>
@@ -39,8 +44,10 @@
                     </div>
                 </div>
                 <div class="chat-input-container-fullpage">
+                    <button class="btn-voice" onclick="voiceInput()"><i class='bx bxs-microphone'></i></button>
                     <input type="text" id="user-input" placeholder="Ask about symptoms, conditions, or care plans..." />
                     <button id="send-button" onclick="sendMessage()"><i class='bx bxs-send'></i></button>
+                    <button class="btn-book" onclick="bookAppointment()"><i class='bx bxs-calendar'></i></button>
                 </div>
             </div>
 
